@@ -493,3 +493,4 @@ func isNamed(value interface{}) bool {
 		return rv.Type().Name() != ""
 	}
 	return false
+}
