@@ -489,6 +489,7 @@ func isNamed(value interface{}) bool {
 	if rv.Kind() == reflect.Ptr {
 		rv = rv.Elem()
 	}
-
-	return rv.Type().Name() != ""
-}
+	if rv.IsValid() {
+		return rv.Type().Name() != ""
+	}
+	return false
